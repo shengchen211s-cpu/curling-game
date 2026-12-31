@@ -38,6 +38,16 @@ browser and play offline.
 Open `game/index.html` directly in a browser, or serve the folder with any
 static file server.
 
+## Submission
+
+`main.ts` (Node 22, standard library only) is the make.fun entry point: it
+copies `game/` and `screenshots/` to the output directory and writes
+`dossier.json` via the vendored `vendor/makefun-game.ts`. Local check:
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
 ## License
 
 MIT — see `LICENSE`.
